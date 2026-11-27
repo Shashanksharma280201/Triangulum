@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>Triangulum Embedded — Rugged compute for hard places</title>
+  <meta name="description" content="Triangulum Embedded Innovative Solutions supplies fanless embedded systems, industrial boards, rack-mount computers and industrial displays for rail, defence, mining, pharma, automotive and aviation." />
+  <meta name="theme-color" content="#f5f3ef" />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/src/style.css" />
+</head>
+<body>
+  <!-- preloader: counts up, then collapses into a slit and opens (terminal-industries letterbox) -->
+  <div class="loader" aria-hidden="true">
+    <div class="loader__inner">
+      <svg class="mark mark--lg" viewBox="140 40 990 1120" role="img" aria-label="Triangulum Embedded logo"><defs><linearGradient id="tBL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a74ff"/><stop offset="1" stop-color="#033f8e"/></linearGradient><linearGradient id="tRL" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a0000"/><stop offset="1" stop-color="#ff0a0a"/></linearGradient><linearGradient id="tGL" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd60f"/><stop offset="1" stop-color="#0b7600"/></linearGradient></defs><polygon class="lf lf--r" fill="url(#tRL)" points="296,50 1120,517 1120,683 417,260 415,828 296,887"/><polygon class="lf lf--g" fill="url(#tGL)" points="417,260 1118,683 308,1153 162,1105 903,698 415,400"/><polygon class="lf lf--b" fill="url(#tBL)" points="148,122 296,50 296,887 793,632 903,698 162,1105"/></svg>
+      <div class="loader__word"><span>Triangulum</span> <em>Embedded</em></div>
+    </div>
+    <div class="loader__foot">
+      <div class="loader__row mono"><span class="loader__msg">Power-on self test</span><span class="loader__count">0%</span></div>
+      <div class="loader__bar"><i></i></div>
+      <div class="loader__row mono dim"><span>Rugged edge compute</span><span>12.97° N, 77.59° E</span></div>
+    </div>
+  </div>
+
+    <canvas id="gl" aria-hidden="true"></canvas>
+  <div class="callouts" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a href="#top" class="nav__brand" aria-label="Triangulum Embedded — home">
+      <svg class="mark" viewBox="140 40 990 1120" role="img" aria-label="Triangulum Embedded logo"><defs><linearGradient id="tBN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0a74ff"/><stop offset="1" stop-color="#033f8e"/></linearGradient><linearGradient id="tRN" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7a0000"/><stop offset="1" stop-color="#ff0a0a"/></linearGradient><linearGradient id="tGN" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1fd60f"/><stop offset="1" stop-color="#0b7600"/></linearGradient></defs><polygon fill="url(#tRN)" points="296,50 1120,517 1120,683 417,260 415,828 296,887"/><polygon fill="url(#tGN)" points="417,260 1118,683 308,1153 162,1105 903,698 415,400"/><polygon fill="url(#tBN)" points="148,122 296,50 296,887 793,632 903,698 162,1105"/></svg>
+      <span>Triangulum<em>Embedded</em></span>
+    </a>
+    <nav class="nav__links" aria-label="Primary">
+      <a href="#anatomy">RCO-3000</a>
+      <a href="#products">Products</a>
+      <a href="#industries">Industries</a>
+      <a href="#about">About</a>
+    </nav>
+    <a href="#contact" class="btn btn--sm">Talk to an engineer</a>
+  </header>
+
+  <!-- fixed HUD readouts (igloo-style instrument chrome) -->
+  <div class="hud mono" aria-hidden="true">
+    <div class="hud__bl"><span class="led"></span>RCO-3000-RPL<br /><span class="dim">Rotation <b class="hud__rot">000.0</b>° · Open <b class="hud__exp">0</b>%</span></div>
+    <div class="hud__br"><span class="dim">Ambient</span> <b class="hud__temp">25</b>°C<br /><span class="dim">Page</span> <b class="hud__pct">0</b>%</div>
+    <div class="hud__progress"><i></i></div>
+  </div>
+
+  <main id="top">
+    <!-- 01 HERO -->
+    <section class="sec hero" id="hero" data-sec="01" data-name="Overview">
+      <div class="wrap hero__grid">
+        <div class="hero__top">
+          <p class="kicker mono hero-in">Rugged edge compute · Bengaluru, India</p>
+          <p class="mono hero__feature hero-in"><span class="led"></span>Featured system · RCO-3000-RPL</p>
+        </div>
+        <div class="hero__main">
+          <h1 class="hero__title split">Compute that<br />doesn’t flinch</h1>
+          <div class="hero__foot">
+            <p class="lede hero-in">Fanless embedded systems, industrial boards, rack-mount computers and displays for rail, defence, mining, pharma and aviation — specified and supplied from Bengaluru.</p>
+            <div class="hero__cta hero-in">
+              <a href="#anatomy" class="btn">See inside the RCO-3000</a>
+              <a href="#contact" class="btn btn--ghost">Request a quote</a>
+            </div>
+          </div>
+        </div>
+        <ul class="hero__specs">
+          <li class="hero-in"><span class="mono">Processor</span><b>Up to Intel® Core™ i9</b><small class="mono">24 cores · 35 W · 14th Gen</small></li>
+          <li class="hero-in"><span class="mono">Operating range</span><b>−25 to 70 °C</b><small class="mono">Fanless, sealed chassis</small></li>
+          <li class="hero-in"><span class="mono">Shock &amp; vibration</span><b>MIL-STD-810G</b><small class="mono">Rail and vehicle ready</small></li>
+          <li class="hero-in"><span class="mono">Power input</span><b>9–48 VDC</b><small class="mono">Ignition management</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 02 ABOUT -->
+    <section class="sec about" id="about" data-sec="02" data-name="Who we are">
+      <div class="wrap">
+        <p class="kicker mono">Who we are</p>
+        <p class="about__statement scrub-words">We are Triangulum Embedded Innovative Solutions. A world-class line-up of products, combined with state-of-the-art technology — chosen for cost, tuned for efficiency, and delivered when we said it would be.</p>
+        <dl class="facts">
+          <div><dt class="mono">Product lines</dt><dd>4</dd></div>
+          <div><dt class="mono">Industries served</dt><dd>7</dd></div>
+          <div><dt class="mono">Founded in Bengaluru</dt><dd>2018</dd></div>
+        </dl>
+        <div class="clients">
+          <span class="mono">Delivered for</span>
+          <img src="/media/tri/client-bel.png" alt="Bharat Electronics" />
+          <img src="/media/tri/client-alstom.png" alt="Alstom" />
+          <img src="/media/tri/client-tsts.png" alt="TSTS" />
+          <span class="mono clients__sep">Partner</span>
+          <img src="/media/tri/client-aaeon.png" alt="AAEON" />
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 ANATOMY (pinned, model explodes) -->
+    <section class="sec anatomy" id="anatomy" data-sec="03" data-name="Anatomy">
+      <div class="anatomy__pin">
+        <div class="wrap anatomy__grid">
+          <div class="anatomy__head">
+            <p class="kicker mono">Flagship system</p>
+            <h2 class="split">Inside the<br />RCO-3000-RPL</h2>
+          </div>
+          <ol class="steps">
+            <li class="step is-active">
+              <span class="mono step__n">01</span>
+              <h3>Desktop-class silicon, no fan</h3>
+              <p>Up to Intel® Core™ i9-14900T — 24 cores, 32 threads, up to 5.5&nbsp;GHz at 35&nbsp;W — cooled entirely by the extruded aluminium fin crown.</p>
+            </li>
+            <li class="step">
+              <span class="mono step__n">02</span>
+              <h3>Memory and storage that survive the shake</h3>
+              <p>DDR5 SO-DIMM up to 48&nbsp;GB, three M.2 slots, and two 2.5″ SATA bays with RAID 0/1/5 — one hot-swappable from the front.</p>
+            </li>
+            <li class="step">
+              <span class="mono step__n">03</span>
+              <h3>I/O you swap instead of re-specifying</h3>
+              <p>EDGEBoost I/O modules slide into the front bay: 4× M12 PoE, 2× 10GbE, extra USB, or 5G-ready M.2 B-Key.</p>
+            </li>
+          </ol>
+          <div class="anatomy__meter mono" aria-hidden="true"><span>Exploded view</span><i><b></b></i></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 I/O -->
+    <section class="sec io" id="io" data-sec="04" data-name="Rear I/O">
+      <div class="wrap io__grid">
+        <div>
+          <p class="kicker mono">Rear panel</p>
+          <h2 class="split" data-reveal-at="top 30%">Every port<br />where you need it</h2>
+          <p class="lede reveal" data-reveal-at="top 40%">The rear panel carries the whole plant: displays, fieldbus, sensors and power, with nothing hanging off a dongle.</p>
+        </div>
+        <ul class="spec-list reveal-list">
+          <li><span class="mono">Display</span><b>4× DisplayPort 1.4a</b><small>4 independent screens, Intel UHD 770</small></li>
+          <li><span class="mono">Network</span><b>2× 2.5GbE · Intel I226</b><small>TSN, Wake-on-LAN, PXE</small></li>
+          <li><span class="mono">USB</span><b>6× USB 3.2 Gen 2</b><small>10 Gbps each</small></li>
+          <li><span class="mono">Serial</span><b>3× RS-232/422/485</b><small>plus 2-channel CAN bus</small></li>
+          <li><span class="mono">Digital I/O</span><b>8 DI + 8 DO</b><small>isolated</small></li>
+          <li><span class="mono">Power</span><b>9–48 VDC terminal block</b><small>ignition management, OVP / OCP / reverse polarity</small></li>
+          <li><span class="mono">Wireless</span><b>Wi-Fi 6E · BT 5.3 · 5G/LTE</b><small>3 SIM sockets, 5 antenna holes</small></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 05 RUGGED -->
+    <section class="sec rugged" id="rugged" data-sec="05" data-name="Environment">
+      <div class="wrap">
+        <p class="kicker mono">Environment</p>
+        <h2 class="split">Cold yards, hot cabinets, constant vibration</h2>
+        <div class="stats">
+          <div class="stat"><span class="stat__v"><b data-count="-25">0</b>°C</span><span class="mono">Lowest operating temperature</span></div>
+          <div class="stat"><span class="stat__v"><b data-count="70">0</b>°C</span><span class="mono">Highest operating temperature</span></div>
+          <div class="stat"><span class="stat__v">810G</span><span class="mono">MIL-STD shock and vibration</span></div>
+          <div class="stat"><span class="stat__v">9–48 V</span><span class="mono">DC input, no fans to clog</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 06 PRODUCTS: split reveal (annnimate) into a horizontal gallery (oryzo) -->
+    <section class="sec products" id="products" data-sec="06" data-name="Products">
+      <div class="products__pin">
+        <div class="hscroll">
+          <div class="hscroll__track">
+            <div class="hpanel hpanel--intro">
+              <div class="intro-stage" aria-hidden="true"></div>
+              <div>
+                <p class="kicker mono">What we supply</p>
+                <h2>Twenty systems,<br />five families</h2>
+                <p class="lede">From DIN-rail gateways to dual-GPU workstations. Open any model in 3D, then ask us for a configuration.</p>
+                <ol class="fam-index mono"></ol>
+              </div>
+            </div>
+            <!-- families and cards are rendered from src/products.js -->
+          </div>
+        </div>
+        <div class="hscroll__meter mono" aria-hidden="true"><span class="hscroll__fam">CPU computing</span><i><b></b></i></div>
+        <div class="split-cover" aria-hidden="true">
+          <div class="split-cover__half split-cover__half--l"><img src="/media/tri/slide2.webp" alt="" /></div>
+          <div class="split-cover__half split-cover__half--r"><img src="/media/tri/slide2.webp" alt="" /></div>
+          <div class="split-cover__title">
+            <p class="mono">Product range</p>
+            <h2>Built for the line,<br />the track and the rack</h2>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 INDUSTRIES: section stack (annnimate) with Triangulum's own photography -->
+    <section class="industries" id="industries" data-sec="07" data-name="Industries">
+      <div class="ind-intro wrap">
+        <p class="kicker mono">Where it runs</p>
+        <h2 class="split">Seven industries that<br />can’t afford a reboot</h2>
+      </div>
+      <div class="stack">
+        <article class="stack__card">
+          <div class="stack__frame">
+            <img src="/media/tri/slide3.webp" alt="Metro train in a tunnel" loading="lazy" decoding="async" />
+            <div class="stack__shade"></div>
+            <div class="stack__body">
+              <span class="mono stack__n">01 / 04 · Railways</span>
+              <h3>On-board and wayside computing for metro and mainline rail</h3>
+              <p>Fanless systems with wide-range DC input for equipment cabinets beside the track and inside rolling stock.</p>
+              <div class="stack__systems mono"><span>Systems to consider</span><a href="#products">ACO-6000-RPL</a> <a href="#products">RCO-3000-RPL</a> <a href="#products">DCO-1000-ASL</a></div>
+            </div>
+            <div class="stack__dim"></div>
+          </div>
+        </article>
+        <article class="stack__card">
+          <div class="stack__frame">
+            <img src="/media/tri/slide1.webp" alt="Operator at a pharmaceutical packaging line" loading="lazy" decoding="async" />
+            <div class="stack__shade"></div>
+            <div class="stack__body">
+              <span class="mono stack__n">02 / 04 · Pharmaceuticals</span>
+              <h3>Line control and records on cleanroom floors</h3>
+              <p>Sealed panel PCs and stainless displays that can be wiped down between batches.</p>
+              <div class="stack__systems mono"><span>Systems to consider</span><a href="#products">SIO-W321-MTL</a> <a href="#products">AIO-W215-MTL</a></div>
+            </div>
+            <div class="stack__dim"></div>
+          </div>
+        </article>
+        <article class="stack__card">
+          <div class="stack__frame">
+            <img src="/media/tri/slide2.webp" alt="Robots on an automotive assembly line" loading="lazy" decoding="async" />
+            <div class="stack__shade"></div>
+            <div class="stack__body">
+              <span class="mono stack__n">03 / 04 · Automotive</span>
+              <h3>Vision inspection and test cells next to the robots</h3>
+              <p>GPU edge computers that run inspection models where the parts are made.</p>
+              <div class="stack__systems mono"><span>Systems to consider</span><a href="#products">RCO-6000-RPL</a> <a href="#products">KCO-3000-RPL</a> <a href="#products">JCO-6000-ORN</a></div>
+            </div>
+            <div class="stack__dim"></div>
+          </div>
+        </article>
+        <article class="stack__card">
+          <div class="stack__frame">
+            <img src="/media/tri/rail1.webp" alt="Railway switches in a yard" loading="lazy" decoding="async" />
+            <div class="stack__shade"></div>
+            <div class="stack__body">
+              <span class="mono stack__n">04 / 04 · Defence, mining, aerospace, aviation</span>
+              <h3>Compute for vehicles, pits, test benches and airports</h3>
+              <p>Sealed IP66 Jetson systems, rack servers for control rooms, and rugged boxes for shelters and ground equipment.</p>
+              <div class="stack__systems mono"><span>Systems to consider</span><a href="#products">WCO-6000-THR</a> <a href="#products">LLM-1U-RPL</a> <a href="#products">RCO-1000-ASL</a></div>
+            </div>
+            <div class="stack__dim"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 08 CONTACT -->
+    <section class="sec contact" id="contact" data-sec="08" data-name="Contact">
+      <div class="wrap contact__grid">
+        <div>
+          <p class="kicker mono">Contact</p>
+          <h2 class="split">Put compute<br />where it’s hard</h2>
+          <p class="lede reveal">Tell us the environment, the I/O and the quantity. We’ll come back with a configuration and a date.</p>
+          <address class="addr reveal">
+            <span class="mono">Office</span>
+            #367, 11th Cross, 2nd Block,<br />Near BDA Complex, R.T. Nagar,<br />Bengaluru 560032
+            <span class="mono">Direct</span>
+            <a href="mailto:info@triangulumembedded.com">info@triangulumembedded.com</a>
+            <a href="tel:+919538577518">+91 95385 77518</a>
+          </address>
+        </div>
+        <form class="form reveal" novalidate>
+          <label><span class="mono">Name</span><input name="name" required autocomplete="name" /></label>
+          <label><span class="mono">Company</span><input name="company" autocomplete="organization" /></label>
+          <label><span class="mono">Email</span><input name="email" type="email" required autocomplete="email" /></label>
+          <label><span class="mono">Industry</span>
+            <select name="industry">
+              <option>Railways</option><option>Defence</option><option>Pharmaceuticals</option><option>Mining</option><option>Automotive</option><option>Aerospace</option><option>Civil aviation</option><option>Other</option>
+            </select>
+          </label>
+          <label class="full"><span class="mono">What are you building?</span><textarea name="msg" rows="4" placeholder="Environment, I/O, quantity, timeline"></textarea></label>
+          <button class="btn full" type="submit">Send enquiry</button>
+          <p class="form__note mono full" role="status"></p>
+        </form>
+      </div>
+      <div class="stage" aria-hidden="true"><div class="stage__spot"></div><span class="mono">RCO-3000-RPL · 192 × 227 × 69.5 mm</span></div>
+    </section>
+  </main>
+
+  <!-- footer: content rises out of a mask as it scrolls in; wordmark lifts letter by letter -->
+  <footer class="foot" id="footer">
+    <div class="foot__inner wrap">
+      <div class="foot__top">
+        <p class="foot__lead">Rugged embedded computing for Indian industry, specified and supplied from Bengaluru since 2018.</p>
+        <a href="#contact" class="btn btn--light">Request a quote</a>
+      </div>
+      <div class="foot__cols">
+        <div><span class="mono">Products</span><a href="#products">CPU computing</a><a href="#products">GPU & edge AI</a><a href="#products">Displays & panel PCs</a><a href="#products">Rack-mount servers</a><a href="#products">Boards & modules</a></div>
+        <div><span class="mono">Company</span><a href="#about">About</a><a href="#industries">Industries</a><a href="#anatomy">RCO-3000-RPL</a><a href="https://www.facebook.com/TriangulumEmbedded" rel="noopener">Facebook ↗</a></div>
+        <div><span class="mono">Office</span><p>#367, 11th Cross, 2nd Block,<br />Near BDA Complex, R.T. Nagar,<br />Bengaluru 560032</p></div>
+        <div><span class="mono">Direct</span><a href="mailto:info@triangulumembedded.com">info@triangulumembedded.com</a><a href="tel:+919538577518">+91 95385 77518</a></div>
+      </div>
+      <div class="foot__word" aria-hidden="true"><span>Triangulum</span></div>
+      <div class="foot__base mono">
+        <span>© 2026 Triangulum Embedded Innovative Solutions Pvt Ltd</span>
+        <span>Product images and 3D models © Premio Inc. / C&amp;T Solution Inc. Specifications per manufacturer datasheets.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="viewer" hidden role="dialog" aria-modal="true" aria-label="3D model viewer">
+    <div class="viewer__bar"><span class="viewer__title mono"></span><button class="viewer__close btn btn--sm" type="button">Close</button></div>
+    <div class="viewer__frame"></div>
+  </div>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
